@@ -1,0 +1,4 @@
+Continue this project by reading AGENTS.md, docs/spec.md and docs/handoff.md,
+then inspect relevant changed files. Check whether the completion claims have
+supporting evidence. State what is complete, unresolved and the next action.
+Do not implement new features or treat the handoff as proof that tests pass now.

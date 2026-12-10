@@ -1,0 +1,4 @@
+Review only the cancellation behavior against docs/spec.md.
+Inspect implementation and tests. Report findings with file references,
+the violated criterion and a concrete verification step. Do not edit files.
+If no defect is found, say that and list what was actually checked.

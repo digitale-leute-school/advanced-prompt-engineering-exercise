@@ -1,0 +1,5 @@
+We need order cancellation in this repository. Read AGENTS.md, README.md,
+the relevant code and existing tests. Run the baseline tests.
+Before implementing, identify business rules that the code does not establish.
+Ask concise questions about those rules. Propose acceptance criteria and scope.
+Do not implement until we have resolved these decisions.

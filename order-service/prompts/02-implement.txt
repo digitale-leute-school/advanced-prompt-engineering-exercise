@@ -1,0 +1,7 @@
+Save the agreed behavior and acceptance criteria in docs/spec.md.
+Implement cancel_order within that scope and add behavior tests for the criteria.
+You may choose local implementation details and run local tests without asking.
+Do not add dependencies, HTTP routes, real email, payments or unrelated refactors.
+Run the full local test suite. Inspect the diff against the accepted scope.
+Write docs/handoff.md with changed files, decisions, actual commands/results,
+remaining limitations and the next useful action. Distinguish verified from assumed.

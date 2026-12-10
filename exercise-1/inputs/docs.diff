@@ -1,0 +1,8 @@
+diff --git a/README.md b/README.md
+--- a/README.md
++++ b/README.md
+@@ -1,2 +1,4 @@
+ # OrderService
+ Process orders and retrieve summaries.
++Validation failures raise ValidationError; callers must catch it.
++Run the existing test suite with pytest.
